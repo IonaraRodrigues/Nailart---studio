@@ -1,0 +1,19 @@
+{
+  "name": "NailArt Studio Pro — Treino Digital",
+  "short_name": "NailArt Pro",
+  "description": "Estúdio digital gratuito para treino profissional de Nail Art.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121215",
+  "theme_color": "#18181b",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
